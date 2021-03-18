@@ -34,7 +34,7 @@ As an unauthorized user, I want to be able to login to the website via a form, s
 1. **When** I refresh a page
     * **Then** I will still be logged in and stay on that page
 
-## Logout
+## _Logout_
 
 As an authorized user, I want to be able to log out of the website by clicking a button in order to end my current session.
 
@@ -52,7 +52,7 @@ As an authorized user, I want to be able to log out of the website by clicking a
   * When I'm on the `/` route
   * Then there will be a login form with an email and password field and a "Login" button to submit the form.
 
-## Signup
+## _Signup_
 
 As an unauthorized user, I want to be able to sign up for the website via a signup form, so that I can access the website.
 
@@ -86,7 +86,7 @@ As an unauthorized user, I want to be able to sign up for the website via a sign
   * When I refresh the homepage at the `/` route
   * Then I will still be logged in
 
-## Demo User
+## _Demo_ _User_
 
 As a first-time user who just wants to demo Passports, I want to be able to try out the site with a demo user login via a single button click on the login and signup form, so that I can access Passports without having to go through the trouble of creating a new account.
 
@@ -104,7 +104,7 @@ As a first-time user who just wants to demo Passports, I want to be able to try 
   * Then stamps will be added to database
 
 
-## Navigation Bar
+## _Navigation_ _Bar_
 
 As a user regardless of registered status, I want to be able to access the Nav Bar so I can route to different pages on the website. 
 
@@ -127,7 +127,7 @@ As a user regardless of registered status, I want to be able to access the Nav B
   * When I am on any page,
   * Then I can access the same unregistered user navbar features as when I am on the `/` route homepage
 
-## Spots
+## _Spots_
 
 As an unauthorized user, or authorized user, I want to be able to view and compare spots.
 
