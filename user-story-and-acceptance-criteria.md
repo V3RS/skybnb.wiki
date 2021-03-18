@@ -211,3 +211,24 @@ As a logged in user I want to be able to leave reviews for spots I have already 
 * Given that I’m not an authorized user
   * I will see reviews for a spot on that spot’s page
   * I will not be able to leave a review.
+
+
+## _Spot_ _Search_
+
+As an authorized or unauthorized user, I will be able to search for spots based on location and dates
+
+### Questions
+* What is a search based on?
+  * Search will be based on location and dates required.
+* What will search return?
+  * Search will return a list of spots meeting the criteria
+* How will I select dates for a search?
+  * You will pick start and end dates from a calendar dropdown. 
+* Where will be the search bar be displayed?
+  * At the top of landing page and when looking at the searched page and on the spot page
+
+### Acceptance Criteria
+* Given that I’m an authorized user
+  * I will be able to search for spots based on location and dates
+* Given that I’m not an authorized user
+  * I will be able to search for spots based on location and dates
