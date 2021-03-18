@@ -159,3 +159,34 @@ As an unauthorized user, or authorized user, I want to be able to view and compa
 * Given that I'm not an authorized user
   * I will be able to navigate to /spots/:id 
   * and see the full page and NOT be able to book a spot.
+
+## _Booking_ _A_ _Spot_
+	
+As an authorized user I will be able to book a spot and have it show up in my accounts bookings page.
+
+### Questions
+* What happens when a user books a spot?
+  * The spot will become blacked out in the calendar and it will show up in that users booking page.
+* How does a user book a spot?
+  * The user can book a spot through the booking form on a specific spots page.
+* What happens if a user tries to book a spot with dates that are already booked?
+  * Those dates should be blacked out on the date picker.
+* Can a user book multiple spots for the same date?
+  * Yes.
+* What happens what an unauthorized user tries to book a spot?
+  * Will open up a modal to log in if you're unauthorized when you try to book a spot.
+* Can a user delete their booking?
+  * Yes, as long as they try to delete it before the start date.
+* Can a user edit a booking?
+  * Yes, as long as they try to delete it before the start date.
+
+
+### Acceptance Criteria
+* Given that I'm an authorized user
+  * I will see available dates for a spot before trying to book it.
+  * I will be able to books a spot at  /spots/:id 
+  * and see confirmation of a successful booking.
+  * I will be able to delete a created booking
+  * And see a confirmation of that deletion.
+* Given that I'm not an authorized user
+  * I will be directed to login or create an account if I try to book a spot.
