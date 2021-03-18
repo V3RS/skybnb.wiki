@@ -190,3 +190,24 @@ As an authorized user I will be able to book a spot and have it show up in my ac
   * And see a confirmation of that deletion.
 * Given that I'm not an authorized user
   * I will be directed to login or create an account if I try to book a spot.
+
+## _Reviews_
+
+As a logged in user I want to be able to leave reviews for spots I have already stayed at.
+
+### Questions
+* How would I be able to leave a review?
+  * Through the review form on your account page.
+* Where will reviews display?
+  * Underneath the spot on a specific spots page.
+* How can I edit/delete a previous review that I have left.
+  * By finding the review on your account page and clicking edit/delete
+
+### Acceptance Criteria
+* Given that I’m an authorized user
+  * I will see spots that I have stayed at 
+  * And leave a review, or delete/edit it
+  * I will see reviews for a spot on that spot’s page
+* Given that I’m not an authorized user
+  * I will see reviews for a spot on that spot’s page
+  * I will not be able to leave a review.
