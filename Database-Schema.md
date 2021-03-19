@@ -44,7 +44,7 @@ Schema for PostgresQL using SQLAlchemy ORM
 | `id` | Integer| Pk, not null   |
 | `comment` | String| not null   |
 | `user_id` | Integer| not null   |
-| `rating` | Integer| not null   |
+| `rating` | Integer|    |
 
 # `SpotsReviewsJoins`
 | Column Name | Data Type | Details     |
