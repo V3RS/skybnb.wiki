@@ -24,3 +24,24 @@ Schema for PostgresQL using SQLAlchemy ORM
 | `price` | numeric| not null   |
 | `pictures` | string| not null   |
 | `host_id` | Integer| not null   |
+
+# `Pictures`
+| Column Name | Data Type | Details     |
+| :---:        |    :----:   |          :---: |
+| `id` | Integer| Pk, not null   |
+| `img_url` | String| not null   |
+| `spot_id` | Integer| not null   |
+
+# `Amenities`
+| Column Name | Data Type | Details     |
+| :---:        |    :----:   |          :---: |
+| `id` | Integer| Pk, not null   |
+| `amenity` | String| not null   |
+
+# `Reviews`
+| Column Name | Data Type | Details     |
+| :---:        |    :----:   |          :---: |
+| `id` | Integer| Pk, not null   |
+| `comment` | String| not null   |
+| `user_id` | Integer| not null   |
+| `rating` | Integer| not null   |
