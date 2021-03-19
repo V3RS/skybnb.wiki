@@ -45,3 +45,17 @@ Schema for PostgresQL using SQLAlchemy ORM
 | `comment` | String| not null   |
 | `user_id` | Integer| not null   |
 | `rating` | Integer| not null   |
+
+# `SpotsReviewsJoins`
+| Column Name | Data Type | Details     |
+| :---:        |    :----:   |          :---: |
+| `id` | Integer| Pk, not null   |
+| `spot_id` | Integer| not null   |
+| `review_id` | Integer| not null   |
+
+# `SpotsAmenitiesJoins`
+| Column Name | Data Type | Details     |
+| :---:        |    :----:   |          :---: |
+| `id` | Integer| Pk, not null   |
+| `spot_id` | Integer| not null   |
+| `amenity_id` | Integer| not null   |
