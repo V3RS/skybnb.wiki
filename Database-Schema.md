@@ -19,7 +19,7 @@ Schema for PostgresQL using SQLAlchemy ORM
 | `title` | string(255)|  not null   |
 | `Lng` | Numeric| not null   |
 | `Lat` | Numeric| not null   |
-| `Address` | String(255)| not null   |
+| `Address` | String(255)| not null, unique   |
 | `description` | text|  |
 | `price` | numeric| not null   |
 | `pictures` | string| not null   |
