@@ -1,4 +1,4 @@
-Welcome to the skybnb wiki!
+# Welcome to the skybnb wiki!
 
 
 ## [Feature List](./feature-list)
